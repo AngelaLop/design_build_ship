@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Use Claude to Create Music Instrument Learning Tools and Apps — Craft with AI</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="container">
+      <a href="../index.html" class="site-name">Craft with AI</a>
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <article>
+      <header class="post-header">
+        <h1 class="post-title">How to Use Claude to Create Music Instrument Learning Tools and Apps</h1>
+        <div class="post-meta">Mar 24, 2026 &middot; 7 min read</div>
+      </header>
+
+      <div class="post-content">
+        <p>
+          If you've ever wanted to build an app that helps people learn an instrument, Claude can take you surprisingly far — even if you're not a developer. I've been experimenting with using Claude to design, prototype, and build music education tools, and the results have genuinely impressed me. Here's what I've learned.
+        </p>
+
+        <h2>Why Claude for Music Ed Tools?</h2>
+        <p>
+          Music education software sits at a unique intersection: it needs to understand music theory, present information clearly, and ideally be interactive. Claude handles all three. It can reason about scales, chords, and progressions. It can generate clean UI code. And it can help you think through the pedagogy — the actual teaching logic — behind your app.
+        </p>
+        <p>
+          Whether you're a music teacher with an idea or a developer who doesn't know theory, Claude fills in the gaps.
+        </p>
+
+        <h2>Building a Chord Reference App</h2>
+        <p>
+          One of the first things I tried was asking Claude to help me build a chord reference tool for guitar. I described what I wanted: a simple web app where you pick a chord name and see the fingering diagram. Here's what the process looked like:
+        </p>
+        <ul>
+          <li><strong>Step 1:</strong> I described the concept in plain language — "I want a web app that shows guitar chord diagrams. The user picks a chord from a dropdown and sees where to place their fingers on a fretboard."</li>
+          <li><strong>Step 2:</strong> Claude generated the HTML, CSS, and JavaScript, including an SVG-based fretboard renderer.</li>
+          <li><strong>Step 3:</strong> I asked it to add more chords, improve the styling, and make it mobile-friendly. Each iteration took seconds.</li>
+        </ul>
+        <p>
+          Within an hour I had a working chord dictionary with over 30 chords. No frameworks, no dependencies — just clean, static code I could host anywhere.
+        </p>
+
+        <h2>An Interactive Scale Trainer</h2>
+        <p>
+          Next, I wanted something more interactive: a tool that tests you on scales. The idea was simple — it shows you a scale name (say, "D minor pentatonic") and you have to click the correct notes on a fretboard.
+        </p>
+        <p>
+          I asked Claude to design the game logic first, before writing any code. It outlined a clean architecture:
+        </p>
+        <ul>
+          <li>A data layer mapping every note on the fretboard</li>
+          <li>A quiz engine that picks a random scale and tracks correct/incorrect answers</li>
+          <li>A visual layer that highlights notes and gives feedback</li>
+        </ul>
+        <p>
+          Then we built it piece by piece. Claude handled the music theory flawlessly — it knew which notes belong to each scale, how modes relate to each other, and how to represent enharmonic equivalents. That's the kind of domain knowledge that would take hours to encode manually.
+        </p>
+
+        <h2>Generating Practice Routines</h2>
+        <p>
+          Not everything has to be a full app. One of the most practical things Claude can do is generate structured practice routines. I asked it to create a 30-day beginner piano plan, and it produced a detailed schedule with:
+        </p>
+        <ul>
+          <li>Daily warm-up exercises (finger independence, scales)</li>
+          <li>Weekly skill targets (reading notation, basic chords, simple songs)</li>
+          <li>Practice time suggestions broken into focused blocks</li>
+          <li>Progress checkpoints to know when to move on</li>
+        </ul>
+        <p>
+          You could turn this into a printable PDF, a mobile app with notifications, or even a web dashboard that tracks completion. Claude can help you build any of those.
+        </p>
+
+        <h2>Ear Training Tools</h2>
+        <p>
+          Ear training is one of the most important skills for any musician, and it's perfect for app-ification. I worked with Claude to create a simple interval recognition trainer:
+        </p>
+        <p>
+          The app plays two notes using the Web Audio API (no sound files needed — Claude wrote the oscillator code) and asks you to identify the interval. It tracks your accuracy over time and focuses on the intervals you struggle with most.
+        </p>
+        <p>
+          Claude even suggested mnemonics for each interval — associating them with the opening notes of well-known songs. That's the kind of teaching insight that makes a tool actually useful, not just functional.
+        </p>
+
+        <h2>Tips for Getting the Best Results</h2>
+        <p>
+          After building several of these tools, here's what I've found works best when working with Claude on music education projects:
+        </p>
+        <ul>
+          <li><strong>Start with the learning goal, not the technology.</strong> Instead of "build me a React app," say "I want to help beginners learn to read sheet music." Claude will suggest the right approach.</li>
+          <li><strong>Ask Claude to explain the theory.</strong> Even if you know music, having Claude articulate the theory helps you verify the app's logic is correct.</li>
+          <li><strong>Iterate in small pieces.</strong> Get a basic version working, then add features one at a time. Claude is excellent at modifying existing code.</li>
+          <li><strong>Use Claude to write the content too.</strong> Lesson text, tooltips, help pages, encouragement messages — Claude writes all of it naturally.</li>
+          <li><strong>Test with real learners.</strong> Claude can build the tool, but real feedback from students will tell you what to improve next.</li>
+        </ul>
+
+        <h2>What You Can Build This Weekend</h2>
+        <p>
+          If this interests you, here are some project ideas you could start today with nothing but Claude and a text editor:
+        </p>
+        <ul>
+          <li>A metronome with programmable tempo changes for practice sessions</li>
+          <li>A flashcard app for music notation reading</li>
+          <li>A chord progression generator that plays audio</li>
+          <li>A fingering chart reference for wind instruments</li>
+          <li>A rhythm trainer that listens to your claps via the microphone</li>
+        </ul>
+        <p>
+          The barrier to building music education tools has never been lower. You don't need a team of developers or a deep understanding of audio programming. You need a clear idea of what would help a learner, and a conversation with Claude to bring it to life.
+        </p>
+      </div>
+
+      <a href="../index.html" class="back-link">&larr; Back to all posts</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      &copy; 2026 Craft with AI. Made by hand, with a little help.
+    </div>
+  </footer>
+
+</body>
+</html>
